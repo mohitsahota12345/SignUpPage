@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Textbook</title>
+    <link rel="stylesheet" href="SignUp1.css" />
+    <script defer src="SignUp.js"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div>
+        <a class="textbook" href="Textbook.com.html">Textbook.com</a></div>
+    </nav>
+
+    <div class="form1">
+      <form id="signupForm">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <br />
+        <input type="password" id="password" placeholder="Password" required />
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm Password"
+          required
+        />
+        <!-- password match message -->
+        <p id="password_match_message"></p>
+
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+
+        <label><input type="radio" name="gender" value="male" required /> Male</label>
+        <label><input type="radio" name="gender" value="female" required /> Female</label>
+
+        <h3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Terms & Conditions</h3>
+        <ul>
+          <li>All purchases made through our website are final and non-refundable.</li>
+          <li>Customers must provide accurate details during registration and checkout.</li>
+          <li>Textbooks are for personal use only and cannot be resold without permission.</li>
+          <li>We are not responsible for delays caused by courier or third-party services.</li>
+          <li>By using our platform, you agree to comply with our policies and guidelines.</li>
+        </ul>
+
+        <label>
+          <input type="checkbox" id="terms" required /> Agree with Terms & Conditions
+        </label>
+        <br />
+        <button class="signupbutton" type="submit" formaction="Thanks.html">Sign Up</button>
+      </form>
+    </div>
+
+    <footer>
+      <h4 class="footer">Contact Us</h4>
+      <p>© 2025 Textbook. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
